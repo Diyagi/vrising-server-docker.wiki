@@ -1,1 +1,1 @@
-Welcome to the vrising-server-docker wiki!
+Here you can find some tips on how to use some of the images features.
